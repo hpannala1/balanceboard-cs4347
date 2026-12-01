@@ -25,6 +25,8 @@ Suggested speaker: Daeve Shah.
 
 ### 4. Create a demonstration task - Harihar - 1 minute
 
+> “I’ll start by creating a high-priority task for Website Redesign and assigning it to Sofia.”
+
 1. Click **Manage Tasks**.
 2. In **Create task**, enter:
    - Project: `Website Redesign`
@@ -39,12 +41,16 @@ Suggested speaker: Daeve Shah.
 
 ### 5. Read the new task - Harihar - 45 seconds
 
+> “Now I’ll find that task in Project Tasks and check that its details were saved.”
+
 1. Click **Project Tasks**.
 2. Set Project to `Website Redesign`, Category to `Testing`, and Assignee to `Sofia Ramirez`.
 3. Click **Apply filters**.
 4. Point out the title, project, assignee, `To Do` status, `High` priority, and `2026-12-03` due date. State that the row was read back from MySQL.
 
 ### 6. Update the task - Harihar - 1 minute
+
+> “I’ll mark the task complete and check that the new status appears in the report.”
 
 1. Click **Manage Tasks** and find `Phase 4 Demo Task` near the top of **Task records**.
 2. Click **Edit / view**.
@@ -55,6 +61,8 @@ Suggested speaker: Daeve Shah.
 
 ### 7. Delete the demonstration task - Harihar - 45 seconds
 
+> “I’ll remove the demo task and check that it disappears from the task list.”
+
 1. Click **Manage Tasks** and find `Phase 4 Demo Task`.
 2. Click **Delete**, then confirm the prompt.
 3. Confirm `Task deleted successfully.`
@@ -63,12 +71,16 @@ Suggested speaker: Daeve Shah.
 
 ### 8. Demonstrate input validation - Risha - 1 minute
 
+> “Let’s see how the form responds when I try to save a task without a title.”
+
 1. Click **Manage Tasks**.
 2. In **Create task**, choose Website Redesign but leave **Task title** empty.
 3. Click **Create task**.
 4. Point out the required-field validation message and explain that the invalid task was not inserted.
 
 ### 9. Demonstrate workload analysis - Risha - 1 minute
+
+> “Let’s look at how many open and overdue tasks each Website Redesign team member has.”
 
 1. Click **Workload**.
 2. Select `Website Redesign` and click **Apply filter**.
@@ -79,6 +91,8 @@ Suggested speaker: Daeve Shah.
 
 ### 10. Demonstrate the vulnerable SELECT - Raahil - 1-2 minutes
 
+> “I’ll start with Part A, which inserts form values directly into the SQL query.”
+
 1. Open **Part A: Vulnerable**.
 2. Run the normal input: `Website Redesign` / `To Do` / `Frontend`. Show **2 matching records**.
 3. Run the incorrect input: `Website Redesign` / `Completed` / `NotARealCategory`. Show **0 matching records**.
@@ -86,6 +100,8 @@ Suggested speaker: Daeve Shah.
 5. Point to **Constructed SELECT query** and say: "Part A concatenates input into the SQL query. The payload changes the WHERE clause, and the hash comments out the remaining filters."
 
 ### 11. Demonstrate the prepared-statement solution - Raahil - 1-2 minutes
+
+> “In Part B, I’ll show how a prepared statement keeps the SQL query separate from the form values.”
 
 1. Click **Part B: Prepared**.
 2. Run `a' OR 1=1 #` / `Completed` / `NotARealCategory` again.

@@ -88,7 +88,7 @@ function demo_validate_select_only(array $values): array
     return $errors;
 }
 
-function demo_render_header(string $title, string $part, string $summary): void
+function demo_render_header(string $title, string $part): void
 {
     ?>
     <!doctype html>
@@ -111,7 +111,6 @@ function demo_render_header(string $title, string $part, string $summary): void
     </header>
     <main>
         <h1><?= e($part) ?>: <?= e($title) ?></h1>
-        <p><?= e($summary) ?></p>
     <?php
 }
 

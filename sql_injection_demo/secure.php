@@ -33,11 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-demo_render_header(
-    'Prepared-statement SELECT',
-    'Part B',
-    'A fixed SQL template binds each form value as a parameter.'
-);
+demo_render_header('Prepared-statement SELECT', 'Part B');
 demo_render_errors($errors);
 demo_render_form($values);
 

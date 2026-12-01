@@ -28,11 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-demo_render_header(
-    'Intentionally vulnerable SELECT',
-    'Part A',
-    'Form values are concatenated directly into the SELECT query.'
-);
+demo_render_header('Vulnerable SELECT', 'Part A');
 demo_render_errors($errors);
 demo_render_form($values);
 

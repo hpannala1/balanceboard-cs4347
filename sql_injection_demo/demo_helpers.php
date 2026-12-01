@@ -11,7 +11,7 @@ function demo_require_local(): void
     $address = $_SERVER['REMOTE_ADDR'] ?? '';
     if ($address !== '' && !in_array($address, ['127.0.0.1', '::1'], true)) {
         http_response_code(403);
-        exit('This intentionally vulnerable demonstration is restricted to localhost.');
+        exit('This page is available only from this computer.');
     }
 }
 
@@ -77,11 +77,11 @@ function demo_validate_select_only(array $values): array
     $errors = [];
     foreach ($values as $value) {
         if (str_contains($value, ';')) {
-            $errors[] = 'Semicolons are disabled in this SELECT-only classroom demo.';
+            $errors[] = 'Semicolons are not accepted in this demonstration.';
             break;
         }
         if (preg_match('/\b(INSERT|UPDATE|DELETE|DROP|ALTER|CREATE|TRUNCATE|REPLACE|GRANT|REVOKE|UNION)\b/i', $value)) {
-            $errors[] = 'Only the demonstrated SELECT-filter bypass is allowed. Data-changing and UNION payloads are disabled.';
+            $errors[] = 'Use the demonstrated SELECT-filter payload.';
             break;
         }
     }
@@ -112,14 +112,6 @@ function demo_render_header(string $title, string $part, string $summary): void
     <main>
         <h1><?= e($part) ?>: <?= e($title) ?></h1>
         <p><?= e($summary) ?></p>
-        <div class="demo-warning" role="note">
-            <strong>Local classroom demonstration only</strong>
-            This module uses disposable sample data and SELECT statements only. Never publish the vulnerable page. The regular BalanceBoard pages continue to use prepared statements.
-        </div>
-        <div class="demo-switcher">
-            <a href="vulnerable.php">Open vulnerable version</a>
-            <a href="secure.php">Open prepared-statement version</a>
-        </div>
     <?php
 }
 
@@ -146,22 +138,6 @@ function demo_render_form(array $values): void
             <a class="button secondary" href="<?= e(basename($_SERVER['PHP_SELF'] ?? '')) ?>">Clear</a>
         </div>
     </form>
-    <?php
-}
-
-function demo_render_test_cases(string $label): void
-{
-    ?>
-    <section class="test-cases">
-        <h2><?= e($label) ?> test inputs</h2>
-        <ol>
-            <li><strong>Normal:</strong> Project <code>Website Redesign</code>, status <code>To Do</code>, category <code>Frontend</code>. Expected with the supplied seed data: 2 tasks.</li>
-            <li><strong>Incorrect:</strong> Project <code>Website Redesign</code>, status <code>Completed</code>, category <code>NotARealCategory</code>. Expected: 0 tasks.</li>
-            <li><strong>Injection:</strong> Project <code>a' OR 1=1 #</code>, status <code>Completed</code>, category <code>NotARealCategory</code>. Part A returns all 36 seeded tasks; Part B returns 0.</li>
-            <li><strong>Optional comment bypass:</strong> Project <code>Website Redesign' #</code> with the same incorrect status and category. Part A returns 8 project tasks; Part B returns 0.</li>
-        </ol>
-        <p>MySQL treats <code>#</code> through the end of the single-line query as a comment. Keep the space before <code>#</code> when typing the payload.</p>
-    </section>
     <?php
 }
 

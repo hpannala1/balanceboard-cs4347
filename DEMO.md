@@ -23,44 +23,75 @@ Suggested speaker: Daeve Shah.
 
 ## 4:00-12:00 - BalanceBoard application
 
-1. **Dashboard (Jasjot Singh):** show the default assigned task, overdue section, and Website Redesign progress. State that the values come from MySQL joins and aggregate queries.
-2. **Create (Saharsh Vaka):** open Manage Tasks and enter:
-   - Project: `CS 4347 Team Project`
-   - Title: `DEMO - Verify CRUD`
-   - Category: `Testing`
-   - Priority: `Medium`
-   - Status: `To Do`
-   - Due date: `2026-12-03`
-   - Assignee: `Sofia Ramirez`
-3. **Read (Saharsh Vaka):** open Project Tasks. Filter project to `CS 4347 Team Project` and category to `Testing`. Point to the new task and Sofia's assignment.
-4. **Update (Harihar Pannala):** open the task, change status to `In Progress` and priority to `High`, save, and return to the filtered report. Confirm both values changed.
-5. **Validation (Harihar Pannala):** start a new task, select the project, leave the title blank, and submit. Show `Please enter a task title.` No row is inserted.
-6. **Report (Risha Mothukuru):** open Workload, select `CS 4347 Team Project`, and explain the open and overdue counts.
-7. **Delete (Harihar Pannala):** return to Manage Tasks, find `DEMO - Verify CRUD`, click Delete, confirm, and show that the filtered report no longer contains it.
+### 4. Create a demonstration task - Harihar - 1 minute
 
-If the TA redirects the demo, prioritize create, read, update, delete, one validation error, and one aggregate report.
+1. Click **Manage Tasks**.
+2. In **Create task**, enter:
+   - Project: `Website Redesign`
+   - Task title: `Phase 4 Demo Task`
+   - Category: `Testing`
+   - Due date: `2026-12-03`
+   - Priority: `High`
+   - Status: `To Do`
+   - Assignee: `Sofia Ramirez`
+3. Click **Create task**.
+4. Confirm the message `Task created successfully.`
+
+### 5. Read the new task - Harihar - 45 seconds
+
+1. Click **Project Tasks**.
+2. Set Project to `Website Redesign`, Category to `Testing`, and Assignee to `Sofia Ramirez`.
+3. Click **Apply filters**.
+4. Point out the title, project, assignee, `To Do` status, `High` priority, and `2026-12-03` due date. State that the row was read back from MySQL.
+
+### 6. Update the task - Harihar - 1 minute
+
+1. Click **Manage Tasks** and find `Phase 4 Demo Task` near the top of **Task records**.
+2. Click **Edit / view**.
+3. Change Status from `To Do` to `Completed`.
+4. Click **Save task and assignments** and confirm `Task updated successfully.`
+5. Return to **Project Tasks**, reapply the Website Redesign / Testing / Sofia filters, and verify the status is `Completed`.
+6. If time permits, open **Dashboard**, select Sofia Ramirez and Website Redesign, and point out that project progress is now 6 of 9 tasks, or 67%.
+
+### 7. Delete the demonstration task - Harihar - 45 seconds
+
+1. Click **Manage Tasks** and find `Phase 4 Demo Task`.
+2. Click **Delete**, then confirm the prompt.
+3. Confirm `Task deleted successfully.`
+4. Show that `Phase 4 Demo Task` is no longer in **Task records**. If desired, open **Project Tasks**, filter by Website Redesign and Sofia Ramirez, and confirm the title is absent.
+5. The Website Redesign project is back to 8 tasks and 63% completion.
+
+### 8. Demonstrate input validation - Risha - 1 minute
+
+1. Click **Manage Tasks**.
+2. In **Create task**, choose Website Redesign but leave **Task title** empty.
+3. Click **Create task**.
+4. Point out the required-field validation message and explain that the invalid task was not inserted.
+
+### 9. Demonstrate workload analysis - Risha - 1 minute
+
+1. Click **Workload**.
+2. Select `Website Redesign` and click **Apply filter**.
+3. Point out the Assigned, Open, and Overdue columns. For example, Sofia Ramirez has 2 assigned, 1 open, and 1 overdue task in the restored dataset.
+4. Explain: "The report joins project members, task assignments, and tasks, then calculates the counts for each member."
 
 ## 12:00-16:00 - Assignment 5 SQL injection
 
-Suggested speaker: Raahil Shaik. Use the same inputs on both pages.
+### 10. Demonstrate the vulnerable SELECT - Raahil - 1-2 minutes
 
-### Part A - intentionally vulnerable SELECT
+1. Open **Part A: Vulnerable**.
+2. Run the normal input: `Website Redesign` / `To Do` / `Frontend`. Show **2 matching records**.
+3. Run the incorrect input: `Website Redesign` / `Completed` / `NotARealCategory`. Show **0 matching records**.
+4. Run the injection input: `a' OR 1=1 #` / `Completed` / `NotARealCategory`. Show **36 matching records**.
+5. Point to **Constructed SELECT query** and say: "Part A concatenates input into the SQL query. The payload changes the WHERE clause, and the hash comments out the remaining filters."
 
-1. Normal: `Website Redesign` / `To Do` / `Frontend` -> **2 rows**.
-2. Incorrect: `Website Redesign` / `Completed` / `NotARealCategory` -> **0 rows**.
-3. Injection: `a' OR 1=1 #` / `Completed` / `NotARealCategory` -> **36 rows**.
-4. Point to the displayed SQL. Explain: "Part A directly concatenates input into the SQL query. The injected OR condition becomes true and the hash character comments out the remaining filters."
+### 11. Demonstrate the prepared-statement solution - Raahil - 1-2 minutes
 
-Optional comment-only example if time permits: `Website Redesign' #` with the same incorrect status and category returns all **8** Website Redesign tasks.
-
-### Part B - prepared statement
-
-1. Repeat the normal test -> **2 rows**.
-2. Repeat the incorrect test -> **0 rows**.
-3. Repeat `a' OR 1=1 #` -> **0 rows**.
-4. Point to the query template and bound values. Explain: "Part B sends the SQL template and values separately. MySQL treats the payload as text, so it cannot change the WHERE clause."
-
-The Assignment 5 account should have `SELECT` only. The regular BalanceBoard pages remain prepared-statement based.
+1. Click **Part B: Prepared**.
+2. Run `a' OR 1=1 #` / `Completed` / `NotARealCategory` again.
+3. Show **0 matching records**.
+4. Point to **Prepared SQL template** and **Bound parameter values**.
+5. Say: "Part B separates the SQL template from the values. MySQL treats the same payload as text, so it cannot change the query."
 
 ## 16:00-20:00 - questions and buffer
 

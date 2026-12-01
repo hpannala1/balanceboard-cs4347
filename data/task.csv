@@ -1,0 +1,37 @@
+TaskID,ProjectID,Title,Description,Category,Priority,Status,DueDate
+1,1,Create homepage wireframe,Create homepage wireframe for the Website Redesign project,Design,Medium,In Progress,2026-09-15
+2,1,Pick color palette,Pick color palette for the Website Redesign project,Design,Medium,Completed,2026-09-21
+3,1,Build navigation bar,Build navigation bar for the Website Redesign project,Frontend,Medium,Completed,2026-09-30
+4,1,Set up contact form backend,Set up contact form backend for the Website Redesign project,Backend,Medium,Completed,2026-10-08
+5,1,Write About Us page,Write About Us page for the Website Redesign project,Content,Low,Completed,2026-10-21
+6,1,Optimize image loading,Optimize image loading for the Website Redesign project,Frontend,High,To Do,2026-10-28
+7,1,Cross-browser testing,Cross-browser testing for the Website Redesign project,Testing,Low,Completed,2026-11-07
+8,1,Fix mobile layout bugs,\N,Frontend,Medium,To Do,\N
+9,2,Design login screen,Design login screen for the Mobile App Launch project,Design,High,To Do,2026-09-22
+10,2,Build REST API for tasks,Build REST API for tasks for the Mobile App Launch project,Backend,Medium,Completed,2026-09-28
+11,2,Push notification service,Push notification service for the Mobile App Launch project,Backend,High,Completed,2026-10-11
+12,2,Write unit tests for API,Write unit tests for API for the Mobile App Launch project,Testing,High,In Progress,2026-10-16
+13,2,Submit to App Store,Submit to App Store for the Mobile App Launch project,Release,Medium,Completed,2026-10-29
+14,2,Beta tester feedback review,Beta tester feedback review for the Mobile App Launch project,Testing,Low,In Progress,2026-11-05
+15,2,Crash reporting setup,Crash reporting setup for the Mobile App Launch project,Backend,Low,In Progress,2026-11-15
+16,2,Dark mode support,Dark mode support for the Mobile App Launch project,Frontend,Low,In Progress,2026-11-24
+17,3,Draw ER diagram,Draw ER diagram for the CS 4347 Team Project project,Design,Medium,Completed,2026-09-17
+18,3,Map ER to relations,Map ER to relations for the CS 4347 Team Project project,Database,Low,Completed,2026-10-01
+19,3,3NF normalization,3NF normalization for the CS 4347 Team Project project,Database,Medium,In Progress,2026-10-08
+20,3,Write create.sql,Write create.sql for the CS 4347 Team Project project,Database,Low,To Do,2026-10-19
+21,3,Generate dummy data,Generate dummy data for the CS 4347 Team Project project,Database,High,To Do,2026-10-27
+22,3,Build HTML forms,Build HTML forms for the CS 4347 Team Project project,Frontend,High,Completed,2026-11-02
+23,3,Write PHP query pages,Write PHP query pages for the CS 4347 Team Project project,Backend,Medium,In Progress,2026-11-11
+24,3,Final presentation slides,Final presentation slides for the CS 4347 Team Project project,Documentation,High,To Do,2026-11-23
+25,4,Book moving company,Book moving company for the Office Move project,Logistics,Medium,Completed,2026-07-05
+26,4,Set up network switches,Set up network switches for the Office Move project,IT,High,Completed,2026-07-12
+27,4,Order desks and chairs,Order desks and chairs for the Office Move project,Facilities,High,Completed,2026-07-18
+28,4,Label boxes by team,Label boxes by team for the Office Move project,Logistics,High,Completed,2026-07-29
+29,5,Write holiday email copy,Write holiday email copy for the Marketing Campaign Q4 project,Email,Medium,Completed,2026-10-17
+30,5,Design banner ads,Design banner ads for the Marketing Campaign Q4 project,Design,Medium,Completed,2026-10-28
+31,5,Schedule social posts,Schedule social posts for the Marketing Campaign Q4 project,Social Media,Medium,Completed,2026-11-07
+32,5,Plan Black Friday promo,Plan Black Friday promo for the Marketing Campaign Q4 project,Content,Low,Completed,2026-11-13
+33,5,Review campaign budget,\N,Planning,Low,To Do,\N
+34,6,Export old records to archive,Export old records to archive for the Legacy Data Cleanup project,Database,Low,Completed,2026-03-25
+35,6,Remove duplicate customers,Remove duplicate customers for the Legacy Data Cleanup project,Database,Medium,Completed,2026-04-03
+36,6,Document cleanup process,Document cleanup process for the Legacy Data Cleanup project,Documentation,Medium,Completed,2026-04-14

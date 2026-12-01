@@ -1,0 +1,14 @@
+config/database.php
+.env
+.env.*
+!.env.example
+tmp/
+vendor/
+.playwright-mcp/
+*.log
+.DS_Store
+Thumbs.db
+
+# Supplied reference document; source SQL and CSV files are tracked separately.
+/TaskC.pdf
+

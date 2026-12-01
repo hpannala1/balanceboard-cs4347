@@ -1,0 +1,16 @@
+UserID,FirstName,LastName,Email,Password,Role
+1,Maya,Patel,maya.patel@balanceboard.com,$2y$10$1dec2f649a2dc6e7813c726a92fa6920e7c7c76c8d1bda65f3f55,Admin
+2,Ethan,Brooks,ethan.brooks@balanceboard.com,$2y$10$c037769c00845ad1447b1fb951513ecad3df7a990f83c9878b36a,Admin
+3,Sofia,Ramirez,sofia.ramirez@balanceboard.com,$2y$10$334c6237de341caba46fbaf90b37ca4294492c47273c1fdf8d472,User
+4,Liam,Nguyen,liam.nguyen@balanceboard.com,$2y$10$4e0b42f345b050f7ea8f9ed35b14a5636d64af90bb4c9f0595283,User
+5,Ava,Thompson,ava.thompson@balanceboard.com,$2y$10$2d06c6724b0dd84e9277c69d754ea928c46378e4f1af19246c8ae,User
+6,Noah,Kim,noah.kim@balanceboard.com,$2y$10$89cfb84689ded5d6f3923fcabaca20821d7924e808a53a333685b,User
+7,Isabella,Garcia,isabella.garcia@balanceboard.com,$2y$10$47e5e7a7d3f475c4b0451ee5b2d5a8ed378e5e62961de88d73af1,User
+8,Lucas,Chen,lucas.chen@balanceboard.com,$2y$10$074b6398471f66966bb847d6a884f4521418c4ab21c412ef80ca4,User
+9,Mia,Johnson,mia.johnson@balanceboard.com,$2y$10$d2c4782e4be23fd62495bccfd9d777994c69a3f41759023f510f4,User
+10,Aiden,Okafor,aiden.okafor@balanceboard.com,$2y$10$d28ddc749e6d2de4a17e6fe4df504eb546256c0edda931dc4bc11,User
+11,Chloe,Martinez,chloe.martinez@balanceboard.com,$2y$10$3944de2f13c24a238d1cf7d91f92dc0f42f71c80a6822daaf77d0,User
+12,Ryan,Singh,ryan.singh@balanceboard.com,$2y$10$9d53fb2984d4bf94ccc35318232ac478b35cade4226bcfa8bbcf5,User
+13,Zara,Ahmed,zara.ahmed@balanceboard.com,$2y$10$2838668abec5c7a9bfb574e3659bedbe5d2ddc709b6585aeb30fb,User
+14,Owen,Walker,owen.walker@balanceboard.com,$2y$10$fac74b3b75f2e0e70f100ac9688cc261ba07726474f1d8a763bb7,User
+15,Priya,Reddy,priya.reddy@balanceboard.com,$2y$10$4af11ee270e7e00211b4727e0579fd646b7c2a2e5a470bf21c5ea,User

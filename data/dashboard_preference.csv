@@ -1,0 +1,14 @@
+UserID,TaskSortOrder,ShowCompleted,DefaultProjectID
+1,Priority,0,\N
+2,DueDate,0,\N
+3,DueDate,1,1
+4,Priority,1,\N
+5,DueDate,0,1
+6,DueDate,0,1
+7,DueDate,0,1
+8,Priority,0,\N
+9,Title,1,2
+10,DueDate,0,2
+11,Priority,1,2
+12,DueDate,0,\N
+13,Priority,0,3
